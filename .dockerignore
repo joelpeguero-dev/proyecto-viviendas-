@@ -1,0 +1,11 @@
+.git
+.venv
+__pycache__
+**/__pycache__
+notebooks
+visualizations
+docs
+models
+logs
+tests
+data/*_temporal.pkl

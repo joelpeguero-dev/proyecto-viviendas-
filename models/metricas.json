@@ -1,0 +1,21 @@
+{
+  "modelo_final": "Regresión Lineal",
+  "criterio": "Menor MAE promedio en validación cruzada de 5 pliegues sobre entrenamiento",
+  "entrenamiento": 223,
+  "prueba": 56,
+  "sklearn": "1.8.0",
+  "modelos": {
+    "Regresión Lineal": {
+      "MAE_CV": 1950116.5115705647,
+      "MAE": 1809379.3852694225,
+      "RMSE": 2369040.035273106,
+      "R2": 0.914383419375805
+    },
+    "Random Forest": {
+      "MAE_CV": 2027173.519731313,
+      "MAE": 1617612.400625,
+      "RMSE": 2111962.759393156,
+      "R2": 0.9319566651400999
+    }
+  }
+}

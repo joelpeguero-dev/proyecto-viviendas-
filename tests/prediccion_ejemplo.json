@@ -1,0 +1,10 @@
+{
+  "zona": "Naco",
+  "tipo_propiedad": "Apartamento",
+  "estado_propiedad": "Bueno",
+  "habitaciones": 3,
+  "banos": 2,
+  "metros_cuadrados": 150,
+  "antiguedad_anios": 10,
+  "parqueos": 1
+}

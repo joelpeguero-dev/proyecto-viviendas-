@@ -1,0 +1,72 @@
+{
+  "filas_originales": 281,
+  "nulos_originales": {
+    "id_vivienda": 0,
+    "zona": 0,
+    "tipo_propiedad": 0,
+    "estado_propiedad": 0,
+    "habitaciones": 1,
+    "banos": 0,
+    "metros_cuadrados": 1,
+    "antiguedad_anios": 0,
+    "parqueos": 0,
+    "precio_dop": 1,
+    "fecha_publicacion": 0
+  },
+  "eliminaciones": {
+    "duplicados_exactos": 1,
+    "id_invalido": 0,
+    "id_repetido": 0,
+    "precio_nulo_o_no_positivo": 1,
+    "area_no_positiva": 0,
+    "habitaciones_invalido": 0,
+    "banos_invalido": 0,
+    "antiguedad_anios_invalido": 0,
+    "parqueos_invalido": 0,
+    "categoria_o_fecha_faltante": 0
+  },
+  "imputaciones": {
+    "habitaciones": {
+      "cantidad": 1,
+      "valor": 2,
+      "ids": [
+        97
+      ]
+    },
+    "banos": {
+      "cantidad": 0,
+      "valor": 2,
+      "ids": []
+    },
+    "metros_cuadrados": {
+      "cantidad": 1,
+      "valor": 179.5,
+      "ids": [
+        59
+      ]
+    },
+    "antiguedad_anios": {
+      "cantidad": 0,
+      "valor": 18,
+      "ids": []
+    },
+    "parqueos": {
+      "cantidad": 0,
+      "valor": 2,
+      "ids": []
+    }
+  },
+  "correcciones": {
+    "zona": 0,
+    "tipo_propiedad": 0,
+    "estado_propiedad": 0,
+    "id_vivienda": 0,
+    "habitaciones": 0,
+    "banos": 0,
+    "metros_cuadrados": 0,
+    "antiguedad_anios": 0,
+    "parqueos": 0,
+    "precio_dop": 0
+  },
+  "filas_limpias": 279
+}
